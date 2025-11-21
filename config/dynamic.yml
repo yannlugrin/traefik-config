@@ -1,0 +1,7 @@
+tls:
+  certificates:
+    - certFile: "/etc/certs/_wildcard.local.pem"
+      keyFile: "/etc/certs/_wildcard.local-key.pem"
+
+    - certFile: "/etc/certs/_wildcard.dev.pem"
+      keyFile: "/etc/certs/_wildcard.dev-key.pem"
